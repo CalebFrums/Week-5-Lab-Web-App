@@ -1,0 +1,17 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+
+## SQLite database
+*.db
+
+## Visual Studio
+.vs/
+
+## Rider
+.idea/
+
+## macOS
+.DS_Store
